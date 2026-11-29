@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: Soul Filter — ABPindo
-! Last modified: 2026-11-28 02:33 UTC
+! Last modified: 2026-11-29 01:06 UTC
 ! Source: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt
-! Rules: 10373
+! Rules: 10375
 
 ||accesstrade.co.id^$third-party
 ||ad-loupe.com^$third-party
@@ -538,6 +538,8 @@ doujin.desu.xxx##+js(aeld, contextmenu)
 info-menarik.net##+js(aopw, ai_front)
 kimcilonly.de##+js(nowoif)
 kingbokep.media##+js(nowoif)
+madouqu.com##+js(aopw, HTMLAnchorElement.prototype.target)
+madouqu.com##+js(remove-attr, target, .pagination a, end stay)
 videyindo.space##+js(aeld, click, popMagic)
 videyindo.space##+js(nowoif)
 ||animekompi.sbs/wp-content/uploads/$media,redirect=noopmp4-1s
