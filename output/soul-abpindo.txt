@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: Soul Filter — ABPindo
-! Last modified: 2026-12-29 02:51 UTC
+! Last modified: 2026-12-30 01:15 UTC
 ! Source: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt
 ! Rules: 10405
 
